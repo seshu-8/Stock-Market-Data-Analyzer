@@ -1,0 +1,37 @@
+==============================================================
+  STOCK MARKET DATA ANALYZER  –  SAMPLE
+  Generated : 2026-05-05 11:35:04
+==============================================================
+
+⚠  DISCLAIMER: This report is for EDUCATIONAL PURPOSES ONLY.
+   It does NOT constitute financial advice.
+
+── PRICE STATISTICS ─────────────────────────────────────────
+  All-Time High                  158.96
+  All-Time Low                   122.95
+  Mean Close                     137.36
+  Median Close                   134.35
+  Std Dev (Close)                9.49
+  Total Trading Days             261
+  Avg Daily Return (%)           0.0129
+  Std Daily Return (%)           1.4219
+  Best Day Return (%)            5.5692
+  Worst Day Return (%)           -3.7971
+  Positive Days                  134
+  Negative Days                  126
+
+── RISK METRICS ─────────────────────────────────────────────
+  Annualised Sharpe Ratio        -0.0777
+  Maximum Drawdown (%)           -22.6535%
+
+── INTERPRETATION ───────────────────────────────────────────
+  Sharpe > 1  →  Good risk-adjusted return
+  Sharpe > 2  →  Very good
+  Sharpe < 0  →  Negative excess return vs risk-free rate
+
+  Max Drawdown shows the worst peak-to-trough loss.
+  The lower (more negative) it is, the riskier the asset.
+
+==============================================================
+  End of Report
+==============================================================

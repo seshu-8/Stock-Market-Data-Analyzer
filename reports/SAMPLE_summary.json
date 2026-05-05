@@ -1,0 +1,23 @@
+{
+    "ticker": "SAMPLE",
+    "generated": "2026-05-05T11:35:04.359315",
+    "statistics": {
+        "All-Time High": 158.96,
+        "All-Time Low": 122.95,
+        "Mean Close": 137.36,
+        "Median Close": 134.35,
+        "Std Dev (Close)": 9.49,
+        "Total Trading Days": 261,
+        "Avg Daily Return (%)": 0.0129,
+        "Std Daily Return (%)": 1.4219,
+        "Best Day Return (%)": 5.5692,
+        "Worst Day Return (%)": -3.7971,
+        "Positive Days": 134,
+        "Negative Days": 126
+    },
+    "risk": {
+        "sharpe_ratio": -0.0777,
+        "max_drawdown_%": -22.6535
+    },
+    "disclaimer": "For educational purposes only. Not financial advice."
+}
