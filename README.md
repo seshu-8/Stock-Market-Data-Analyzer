@@ -224,7 +224,7 @@ After completing this project you will know how to:
 ## 👤 Author
 
 **Your Name**  
-Python Course Project | [GitHub](https://github.com/YOUR_USERNAME) | [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+Python Course Project | [GitHub](https://github.com/seshu-8) | [LinkedIn](https://www.linkedin.com/in/seshu-babu-konijeti-74968b2b9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
